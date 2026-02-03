@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus & Student Life Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #003366;
+            color: #fff;
+            padding: 20px 0;
+        }
+
+        header h1 {
+            text-align: center;
+            margin: 0;
+        }
+
+        nav {
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background: linear-gradient(to right, #0052cc, #0073e6);
+            color: #fff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .section {
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .section h2 {
+            text-align: center;
+            color: #003366;
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #0052cc;
+        }
+
+        .testimonials {
+            background: #e8f0ff;
+        }
+
+        form {
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: auto;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        form button {
+            background: #003366;
+            color: #fff;
+            border: none;
+            padding: 12px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        form button:hover {
+            background: #0052cc;
+        }
+
+        footer {
+            background: #003366;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Campus & Student Life Solutions</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#studentlife">Student Life</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Enhancing Campus Experience & Student Success</h2>
+    <p>We provide innovative solutions that support academic growth, student wellbeing, and campus development.</p>
+</section>
+
+<section class="section" id="about">
+    <h2>About Us</h2>
+    <p>
+        Campus & Student Life Solutions is dedicated to improving the overall university and college experience.
+        We work with institutions to create safe, engaging, and supportive environments where students can thrive
+        academically, socially, and personally.
+    </p>
+</section>
+
+<section class="section" id="services">
+    <h2>Our Services</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Academic Support</h3>
+            <p>Tutoring programs, study resources, academic counseling, and digital learning tools.</p>
+        </div>
+        <div class="card">
+            <h3>Student Housing</h3>
+            <p>Modern accommodation solutions, hostel management, and residential life programs.</p>
+        </div>
+        <div class="card">
+            <h3>Campus Technology</h3>
+            <p>Smart campus systems, student portals, and communication platforms.</p>
+        </div>
+        <div class="card">
+            <h3>Wellness & Health</h3>
+            <p>Mental health support, fitness programs, and health awareness initiatives.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="studentlife">
+    <h2>Student Life Solutions</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Clubs & Organizations</h3>
+            <p>Support for student clubs, leadership training, and extracurricular engagement.</p>
+        </div>
+        <div class="card">
+            <h3>Career Development</h3>
+            <p>Internship placement, career counseling, CV workshops, and employer partnerships.</p>
+        </div>
+        <div class="card">
+            <h3>Events & Activities</h3>
+            <p>Campus events, orientation programs, cultural festivals, and social activities.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section testimonials">
+    <h2>What Students Say</h2>
+    <div class="cards">
+        <div class="card">
+            <p>"This platform made campus life easier and more enjoyable. I feel more connected."</p>
+            <strong>- University Student</strong>
+        </div>
+        <div class="card">
+            <p>"The academic and career support helped me plan my future better."</p>
+            <strong>- Final Year Student</strong>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Campus & Student Life Solutions. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
